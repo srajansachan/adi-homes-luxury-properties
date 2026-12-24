@@ -64,7 +64,7 @@ const testimonialsCol1 = [
   },
   {
     name: "Sunil Gupta",
-    role: "Investor, Lucky Palm Valley",
+    role: "Investor, Greater Noida West",
     quote: "Excellent service and complete transparency throughout. The team helped me understand every detail of the investment and I'm very happy with the returns.",
     rating: 5,
   },
@@ -79,7 +79,7 @@ const testimonialsCol1 = [
 const testimonialsCol2 = [
   {
     name: "Amit Verma",
-    role: "Investor, Lucky Palm Valley",
+    role: "Investor, Greater Noida West",
     quote: "I've invested in multiple properties through The ADI Homes. Their market insights and honest advice have helped me build a strong real estate portfolio.",
     rating: 5,
   },
@@ -534,7 +534,7 @@ export default function Index() {
               },
               {
                 q: "Which are the best projects near Jewar International Airport?",
-                a: "Top projects near Jewar Airport include Winsten Park at Knowledge Park 5 (studio apartments from ₹42 Lakhs), Saraswati Landmark at Sector 1 (2/3/4 BHK from ₹45 Lakhs), Lucky Palm Valley (premium residential from ₹55 Lakhs), Astor Square, and WOW Monk. All are well-connected to the airport via the Noida-Greater Noida Expressway."
+                a: "The current portfolio includes Winsten Park at Knowledge Park 5, Saraswati Landmark in Sector 1, Saraswati Executive Homes, Saraswati Embassy, and Saraswati Galleria across Greater Noida West. Contact our team for current pricing and availability."
               },
             ].map((faq, i) => (
               <AnimatedSection key={i} delay={i * 0.08}>
